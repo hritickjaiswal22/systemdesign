@@ -1,0 +1,8 @@
+- While answering for the **Data Model section** for any interview question always think is **Data Normalization** required or an over kill or required for a subset of data ??? 
+- Remember retries not only happens because of user retries but also because of network failures
+- While talking about **writes or POST** data take into account whether **idempotency** is required or not 
+- **Why cursor-based pagination is better than offset-based pagination for continuously growing data**
+	- **Consistency during inserts and deletes:** Offset pagination slices rows by position (`OFFSET`). When new items are inserted or old ones are deleted, row positions shift—causing duplicate items or skipped items between pages. Cursor pagination points to a specific boundary using an opaque cursor based on a deterministic sort order and unique key (often a compound key like `(timestamp, id)`), keeping pages stable as data changes.
+	- **Performance at depth:** `OFFSET N LIMIT M` forces the database to scan and discard `N` rows before returning `M` rows, getting slower as `N` grows. Cursor pagination filters directly with a `WHERE` clause on an indexed sort key plus `LIMIT`, letting the database seek to the right spot and read only the needed rows.
+- While thinking about uploads ALWAYS think about pre-signed urls and which means that upload works in 2 steps 1) Get the pre-signed url(s) from server 2) Then upload the actual media to that location (usually S3)
+- 
