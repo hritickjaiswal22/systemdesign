@@ -1,1 +1,5 @@
-.obsidian/
+backend/.obsidian/*
+!backend/.obsidian/app.json
+
+frontend/.obsidian/*
+!frontend/.obsidian/app.json
