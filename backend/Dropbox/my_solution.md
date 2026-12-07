@@ -48,3 +48,16 @@
 # Mistakes
 
 1. **Incorrect understand of S3 Multipart Data Upload Flow using pre-signed urls**.
+2. Forgot about content based **fingerprint** - This hash value, often created using cryptographic hash functions like SHA-256, serves as a robust and unique identifier for the file's content regardless of its name or the source of the upload.
+3. **Compression** - Since we're uploading directly to S3, compression happens entirely on the client side: the client compresses the file before uploading, and the compressed data is stored in S3 as-is. When downloading, the client decompresses the file after retrieving it. This keeps our backend out of the data path while still benefiting from reduced transfer sizes.
+4. Encryption of files at rest in S3 and CDNs.
+5. Non - Functional requirements did not account for durability and high scalability.
+6. The API interface have endpoints like /upload, /download it should be POST /files, etc.
+7. The API gateway would also be the Load Balancer (LB).
+8. You forgot about **Progress Indicator**.
+9. Tracking of progress in the DB as well by making use of  **chunks** progress array 
+
+# Core patterns for this problems
+
+1. Handling Large Blobs
+2. Scaling via Horizontal scaling
