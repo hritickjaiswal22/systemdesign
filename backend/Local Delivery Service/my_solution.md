@@ -25,7 +25,7 @@
 
 1. GET /products?lat={val}&long={val}
 2. POST /orders {
-   items : productId, quantity
+   items : {productId, quantity}[]
    }
 
 # Architecture
@@ -40,3 +40,8 @@
 
 # Mistakes
 1. (Not a mistake but...) Missed a part of core requirement the availability 
+2. Forgot pagination
+3. Missed availability lookups incorporate traffic and drive time
+4. Missed mentioning horizontal scaling of services
+5. Missed scaling of reads via Read replicas
+6. Missed scaling of writes via db sharding 
