@@ -33,3 +33,7 @@
 - Scaling of reads via DB indexes, Caching , CDN , Leader - Follower architecture with async data syncing and above and Cursor based pagination
 - Scaling of writes via DB sharding using consistent hashing, async workers and hybrid strategy 
 - Complicated architecture and advanced patterns are used.
+
+# References
+
+- https://gemini.google.com/app/e8346733e74a8661?hl=en-IN
