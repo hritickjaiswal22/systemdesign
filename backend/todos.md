@@ -5,3 +5,4 @@
 5. Just understand when to use PostGres, DynamoDB and MongoDB (document based DB)
 6. Understand DynamoDB 
 7. Understand how to handle cross shard queries
+8. How to query matches when using Junction tables (think Tinder and querying similar interests)
