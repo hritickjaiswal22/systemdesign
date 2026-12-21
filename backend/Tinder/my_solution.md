@@ -40,3 +40,13 @@
 
 # Architecture
 
+
+# Mistakes
+
+1. Over-complicating requirements
+2. **When thinking about scale or scalability think - think only Daily Active Users (DAU) , number of reads in a day and number of writes in day**.
+3. While listing Non-Functional requirements be specific **which operation should be low latency , highly consistent , etc**.
+4. Lack of knowledge of Geospatial data working using PostGres - https://youtu.be/agFsGDJxjwA, https://supabase.com/docs/guides/database/extensions/postgis
+5. Unaware of limits of PostGres in terms of number of optimal reads and writes - https://gemini.google.com/app/b8964a51cfca01c9?hl=en-IN (So basically for reads <= 7k QPS no read replicas required. And for writes above 4k QPS will require sharding , or async processing or cache gating)
+6. Unaware of limits of PostGres in terms of memory and size (~1–10 TB)
+7. **Remember Shard-Key can be a Compound Key with logic**.

@@ -34,6 +34,15 @@
 - Scaling of writes via DB sharding using consistent hashing, async workers and hybrid strategy 
 - Complicated architecture and advanced patterns are used.
 
+# Tinder
+
+- **Remember Shard-Key can be a Compound Key with logic**.
+- Use of redis not just as a cache but also for low latency consistent atomic operations.
+- Usage of elasticsearch for low latency searches
+- **Usage of transactions for consistency and making use of compound partition keys for keeping data within a single partition**.
+- Usage of pre-computation whenever feeds like data is to be provided.
+- **Usage and importance of Indexes and Geo-location queries and data structures like PostGIS extension , storing location as Point , GiST spatial index and partial GiST spatial index**. (https://gemini.google.com/app/cfa4db57e30d2834?hl=en-IN, https://gemini.google.com/app/6e79577f087f841c?hl=en-IN, https://youtu.be/agFsGDJxjwA, https://supabase.com/docs/guides/database/extensions/postgis)
+
 # References
 
 - https://gemini.google.com/app/e8346733e74a8661?hl=en-IN
